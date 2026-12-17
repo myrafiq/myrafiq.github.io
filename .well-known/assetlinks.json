@@ -1,10 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.ahmedmagdy.rafiq",
-      "sha256_cert_fingerprints": ["AD:D9:3A:32:40:FE:FD:3A:77:FB:F6:6C:91:93:88:EA:01:9E:72:AA:4F:6D:7A:7C:3E:CF:7C:25:B0:7D:06:28"]
-    }
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.ahmedmagdy.rafiq",
+    "sha256_cert_fingerprints": ["F2:3D:BB:59:70:E4:64:E1:EF:F0:60:EF:80:53:05:46:23:1C:44:7F:B3:49:60:22:5B:5A:58:20:04:DC:30:F8"]
   }
-]
+}]
